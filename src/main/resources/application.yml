@@ -1,0 +1,15 @@
+server:
+  port: 9090
+
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/santoshsaho077/dailyexpensetracker-config-server
+
+services:
+  user-service:
+    url: http://localhost:8080
+  expense-service:
+    url: http://localhost:8081

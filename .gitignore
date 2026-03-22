@@ -1,0 +1,9 @@
+# Ignore Gradle cache and build outputs
+.gradle/
+build/
+
+# Optional: common IDE and OS files (safe extras)
+.idea/
+*.iml
+.DS_Store
+
